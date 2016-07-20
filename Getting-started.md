@@ -1,4 +1,3 @@
-# Getting Started
 ## Contents
  - [Creating a Project](#creating-a-project)
  - [The Stage](#the-stage)
